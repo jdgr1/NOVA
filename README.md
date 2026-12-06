@@ -10,7 +10,7 @@ NOVA is a personal software development initiative focused on building practical
 |---|---|
 | **ASCEND** | A personal portfolio website showcasing skills, certifications, projects, and professional experience. |
 | **ATLAS** | A student productivity platform for organizing notes, study materials, quizzes, schedules, and tasks. |
-| **TRACE** | A browser extension for organizing and reviewing permitted Canvas quiz review information. |
+| **TRACE** | A browser extension for organizing and reviewing quiz review information. |
 
 ## Purpose
 
